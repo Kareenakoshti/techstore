@@ -1,0 +1,103 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: url('./images/img6.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Transparent login box */
+.login-box {
+  width: 350px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.1); /* transparency */
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px); /* glass effect */
+  color: #fff;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.login-box input::placeholder {
+  color: #ddd;
+}
+
+
+/* Button */
+.login-box input[type="submit"] {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 12px rgba(0, 114, 255, 0.4);
+}
+
+/* Hover effect with animation */
+.login-box input[type="submit"]:hover {
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  transform: scale(1.05); /* slight zoom */
+  box-shadow: 0 6px 20px rgba(0, 114, 255, 0.6);
+}
+
+/* Smooth click animation */
+.login-box input[type="submit"]:active {
+  transform: scale(0.95); /* press down effect */
+}
+
+.signup-section {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.signup-section p {
+  color: #ddd;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.signup-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #ff7eb3, #ff758c);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: linear-gradient(90deg, #ff4b75, #ff6a88);
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(255, 120, 140, 0.5);
+}
+
+
