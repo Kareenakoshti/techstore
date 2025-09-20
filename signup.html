@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up Page</title>
+  <link rel="stylesheet" href="assets/signup.css">
+</head>
+<body>
+  <div class="signup-box">
+    <h2>Create Account</h2>
+    <form id="signupForm" onsubmit="return validateSignup()">
+      <input type="text" id="fullname" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password1" placeholder="Password" required>
+      <input type="password" id="password2" placeholder="Confirm Password" required>
+      <input type="submit" value="Sign Up">
+    </form>
+
+    <div class="login-section">
+      <p>Already have an account?</p>
+      <a href="index.html" class="login-btn">Login</a>
+    </div>
+  </div>
+
+  <script>
+    function validateSignup() {
+      let name = document.getElementById("fullname").value.trim();
+      let email = document.getElementById("email").value.trim();
+      let pass1 = document.getElementById("password1").value.trim();
+      let pass2 = document.getElementById("password2").value.trim();
+
+      if (name === "" || email === "" || pass1 === "" || pass2 === "") {
+        alert("Please fill all fields before signing up.");
+        return false; // stop redirect
+      }
+
+      if (pass1 !== pass2) {
+        alert("Passwords do not match.");
+        return false; // stop redirect
+      }
+
+      // ✅ if all good, redirect to about page
+      window.location.href = "about.html";
+      return false; // prevent default submit
+    }
+  </script>
+</body>
+</html>
